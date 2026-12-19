@@ -1,0 +1,12 @@
+# your keys
+.env
+
+# downloaded data and your own results
+cache/
+runs/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+.DS_Store

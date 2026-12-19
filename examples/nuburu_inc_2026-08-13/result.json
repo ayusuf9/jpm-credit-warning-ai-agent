@@ -1,0 +1,345 @@
+{
+ "company": "Nuburu, Inc.",
+ "cik": 1814215,
+ "asof": "2026-08-13",
+ "industry": "Miscellaneous Electrical Machinery, Equipment & Supplies",
+ "model": "claude-sonnet-5-5",
+ "effort": "medium",
+ "system_version": 3,
+ "name_hidden": false,
+ "warning": {
+  "warning_level": 4,
+  "prob_bankruptcy_12m": 0.55,
+  "rationale": "All three specialists agree on severe distress. The Q1 2026 10-Q still carries substantial going-concern doubt, and management itself names sale, liquidation or dissolution as possible outcomes. There is no revenue, and cash fell from $24.7M to $8.3M in one quarter despite about $12M raised. Working capital is about -$27.7M, and equity is only barely positive at $2.2M after a deficit of $15.2M at year-end, so it depends on financing events. NYSE American began delisting proceedings on 2026-07-17 because the stock traded below $0.10. The company has relied on a long string of toxic, dilutive financings. These include convertible debentures, an equity line and Series B preferred priced at the lower of recent closing bids. It also has a 2025 non-reliance restatement and late filings. About $15.5M of debenture matures in December 2026 and the July 2026 raise is meant to redeem it, which relieves near-term pressure. Offsetting this, the company has so far kept access to capital markets, and a reverse split and NYSE appeal could buy time. Another dilutive raise or a restructuring is also possible without a formal bankruptcy filing. The odds of a bankruptcy or receivership within 12 months are therefore high but not certain.",
+  "decisive_evidence": [
+   "Q1 2026 10-Q: substantial doubt about going concern remains, and management names sale, liquidation or dissolution as alternatives",
+   "NYSE American commenced delisting proceedings on 2026-07-17 because the stock traded below $0.10",
+   "Cash fell from $24,661,284 to $8,267,110 in Q1 2026 despite about $12M raised; working capital about -$27.7M",
+   "About $15.5M of the December 2025 debenture matures December 2026, with the July 2026 offering meant to redeem it via dilutive variable-price preferred",
+   "Repeated listing notices, more than 15 financing 8-Ks, a 2025 non-reliance restatement and late 10-Qs"
+  ],
+  "disagreements": "There is no real conflict. The financials specialist rates risk 'high' and the other two 'severe'. I side with the severe view because the delisting, going-concern language and toxic financing pattern are concrete. The financials specialist's data are stale and its flow figures look like repeated annual numbers. Its quarterly burn is therefore unclear, though the Q1 cash drop is confirmed by the filing. The July 2026 refinancing lowers near-term default risk, so I stop short of a very high probability.",
+  "questions_for_human_analyst": [
+   "What were the size and net proceeds of the July 2026 offering, and did it actually redeem the $15.5M debenture?",
+   "What is the cash position and burn rate in the Q2 2026 10-Q, and what did the 10-K auditor opinion say?",
+   "What explains the swing in equity from -$15.2M to +$2.2M in Q1 2026, and are the acquisitions (Lyocon, Maddox) consuming cash or adding value?",
+   "What are the NYSE American appeal and reverse split timelines, and what happens to financing access if the stock is delisted?",
+   "What are the terms and conversion mechanics of the Series B preferred, and what is the remaining share capacity and dilution?",
+   "Are there other debt obligations, covenants or cross-defaults that could trigger acceleration?"
+  ],
+  "served_by": "claude-sonnet-5-5"
+ },
+ "findings": {
+  "filings": {
+   "risk_level": "severe",
+   "summary": "Nuburu's going-concern doubt has not been alleviated. The Q1 2026 10-Q (filed 2026-05-20) says substantial doubt remains even after management's plans. Stockholders' equity was a deficit of $15.2M at 12/31/2025, and positive $2.17M at 3/31/2026. The company has relied on repeated dilutive financings: convertible debentures, an equity line and a continuing stream of registration statements. The stock traded below $0.10 on 2026-07-17, and NYSE American began delisting proceedings that day. The company plans to appeal and do a reverse split. A July 2026 offering is meant to redeem about $15.5M of a December 2025 debenture that matures in December 2026. It also halts use of the equity line for at least 90 days. That relieves some near-term pressure, but it was funded at very low share prices. Other warning signs include a late 10-Q (an NT 10-Q was filed), a 2025 non-reliance restatement (8-K item 4.02), and a 10-K/A. Overall, a high risk of failure or restructuring.",
+   "evidence": [
+    {
+     "source": "0001193125-26-232836",
+     "quote": "Management believes that the actions described above could significantly reduce the conditions that raise substantial doubt of the Company\u2019s ability to continue as a going concern. However, substantial doubt about the Company's ability to continue as a going concern remains.",
+     "why_it_matters": "The latest quarterly report still states substantial going-concern doubt.",
+     "quote_verified": true
+    },
+    {
+     "source": "0001193125-26-232836",
+     "quote": "we will not be able to sustain operations and will need to consider alternatives, which could include a sale, liquidation, or dissolution of the business",
+     "why_it_matters": "Management itself names liquidation as a possible outcome if financing fails.",
+     "quote_verified": true
+    },
+    {
+     "source": "0001193125-26-310537",
+     "quote": "the Company received a letter from the NYSE American stating that it had commenced proceedings to delist the Company\u2019s Common Stock from the NYSE American",
+     "why_it_matters": "Delisting proceedings began after the stock traded below $0.10, which signals severe equity impairment and will constrain capital raising.",
+     "quote_verified": true
+    },
+    {
+     "source": "0001193125-26-310537",
+     "quote": "to redeem the approximately $15.5 million remaining principal amount of the outstanding December 2025 debenture, which matures in December 2026",
+     "why_it_matters": "A large near-term debt maturity is being refinanced through a dilutive equity offering.",
+     "quote_verified": true
+    }
+   ],
+   "data_gaps": [
+    "No financial statement data on cash balance or burn was reviewed",
+    "The 10-K auditor opinion text was not read",
+    "The size and net proceeds of the July 2026 offering were not confirmed",
+    "The S-1 filings could not be read"
+   ],
+   "served_by": "claude-sonnet-5-5"
+  },
+  "financials": {
+   "risk_level": "high",
+   "summary": "Nuburu shows high distress risk. It has no revenue, large losses, and current liabilities far above current assets. Cash rose recently, but that came from financing rather than operations, and cash burn is about $16M a year. At 2026-03-31, cash was $8.27M, current assets $35.7M and current liabilities $63.4M, so working capital was about -$27.7M. Total assets were $76.1M against liabilities of $73.0M, leaving thin equity of $2.2M. Equity was -$15.2M at 2025-12-31 and -$53.9M at 2025-09-30, so the improvement points to recapitalisation or asset revaluation rather than earnings. Retained earnings are -$200.9M. Trailing operating cash flow was -$16.1M and EBIT -$18.4M. Net income of -$79.1M probably includes large non-cash charges. Cash fell from $24.7M to $8.3M in one quarter, which implies a burn rate far above the annual figure if the quarter is taken at face value, or else cash was spent on assets. At that pace cash covers only a few quarters. The Altman Z'' score is -12.6, which is distressed, though it is less informative for a company like this. The latest data are about 135 days old, and the 2025-12-31 and 2026-03-31 filings repeat the same annual income figures, so the flow figures are not clearly current.",
+   "evidence": [
+    {
+     "source": "financials",
+     "quote": "2026-03-31: cash 8,267,110; current_assets 35,693,910; current_liabilities 63,384589",
+     "why_it_matters": "Current liabilities are far above current assets, and cash covers only a small part of them, so the company depends on refinancing or new capital.",
+     "quote_verified": null
+    },
+    {
+     "source": "financials",
+     "quote": "cash 24,661,284 at 2025-12-31 vs 8,267,110 at 2026-03-31; cfo -16,090,302",
+     "why_it_matters": "Cash fell by about $16M in one quarter, which implies rapid consumption of the cash raised.",
+     "quote_verified": null
+    },
+    {
+     "source": "financials",
+     "quote": "equity 2,172,572 (2026-03-31) vs -15,182,173 (2025-12-31); -53,856,310 (2025-09-30)",
+     "why_it_matters": "Equity is barely positive and only recently recovered, which suggests it depends on financing events.",
+     "quote_verified": null
+    },
+    {
+     "source": "financials",
+     "quote": "revenue 0; net_income -79,071,276; z2 -12.565",
+     "why_it_matters": "There is no revenue, losses are large, and the Z'' score is in the distress zone.",
+     "quote_verified": null
+    }
+   ],
+   "data_gaps": [
+    "No filing text or going-concern language reviewed",
+    "Latest balance sheet is about 135 days old",
+    "Income and cash flow figures look like repeated annual figures, so the current quarterly burn is unclear",
+    "Debt maturities and the terms of any new financing are unknown",
+    "No market data"
+   ],
+   "served_by": "claude-sonnet-5-5"
+  },
+  "events": {
+   "risk_level": "severe",
+   "summary": "Nuburu shows a company that has lost control of its situation. Over the past 15 months it has done a continuous string of dilutive financings, received repeated NYSE American listing notices, and is now facing delisting proceedings. The credit backdrop is benign, so the stress comes from the company itself. The Baa spread is 1.67 points, at the 17th percentile of the last ten years.\n\nKey facts:\n- **Going concern:** The Q1 2026 10-Q, filed 2026-05-20 after an NT 10-Q on 2026-05-18, says substantial doubt remains. It cites operating losses, negative operating cash flow, significant debt service and reliance on external financing.\n- **Cash:** Cash fell from $24.7M at year-end 2025 to $8.3M at 2026-03-31, even after about $12M raised in the February 2026 offering. Q1 stockholders' equity was only $2.2M, against a deficit of $15.2M at year-end.\n- **Financing:** There were more than 15 financing 8-Ks since mid-2025, many with item 2.03 debt obligations and 3.02 unregistered equity sales. There were also repeated S-1 and 424B5 filings, a standby equity purchase agreement (SEPA, an equity line), and convertible debentures with monthly amortization.\n- **July 2026 raise:** A July 2026 offering used Series B preferred convertible at the lower of two recent closing bids, with a 90-day issuance lockup. It was partly meant to redeem about $15.5M of debenture and halt use of the equity line.\n- **Listing:** On 2026-07-17 NYSE American started delisting proceedings because the stock traded below $0.10. The company plans to appeal and do a reverse split. There were earlier 3.01 notices in July 2025, October 2025, February 2026 and May 2026.\n- **Accounting:** An 8-K Item 4.02 non-reliance notice in June 2025 and a 10-Q/A in July 2025 point to restatement. There were also NT 10-Q filings in both May 2025 and May 2026.\n- **Other:** There was a March 2026 5.02 officer or director departure, and the company is acquiring businesses (Lyocon, Maddox) while distressed.\n\nThe pattern is survival financing with toxic, dilutive terms, which is not routine housekeeping.",
+   "evidence": [
+    {
+     "source": "0001193125-26-310537",
+     "quote": "the Company received a letter from the NYSE American stating that it had commenced proceedings to delist the Company\u2019s Common Stock from the NYSE American because the Company was not in compliance with Section 1003(f)(v)",
+     "why_it_matters": "Delisting proceedings started because the stock traded below $0.10. That signals extreme dilution and collapsed equity value.",
+     "quote_verified": true
+    },
+    {
+     "source": "0001193125-26-232836",
+     "quote": "substantial doubt about the Company's ability to continue as a going concern remains.",
+     "why_it_matters": "Management itself acknowledges going-concern doubt.",
+     "quote_verified": true
+    },
+    {
+     "source": "0001193125-26-232836",
+     "quote": "we had cash and cash equivalents of $8,267,110 as compared to $24,661,284 as of December 31, 2025",
+     "why_it_matters": "Cash fell by two-thirds in one quarter despite new capital raised.",
+     "quote_verified": true
+    },
+    {
+     "source": "0001193125-26-310537",
+     "quote": "to redeem the approximately $15.5 million remaining principal amount of the outstanding December 2025 debenture",
+     "why_it_matters": "The company is using a dilutive raise to refinance debt, with variable-price convertible preferred and a halt to the equity line.",
+     "quote_verified": true
+    },
+    {
+     "source": "filing_list",
+     "quote": "8-K 2025-06-25 item 4.02 non-reliance; NT 10-Q 2025-05-16 and 2026-05-18",
+     "why_it_matters": "Non-reliance and repeated late filings point to weak financial controls.",
+     "quote_verified": null
+    },
+    {
+     "source": "market",
+     "quote": "Baa spread 1.67 pts, 17th percentile",
+     "why_it_matters": "The credit backdrop is benign, so the distress is company-specific.",
+     "quote_verified": null
+    }
+   ],
+   "data_gaps": [
+    "Q2 2026 10-Q not yet filed, so no June 30 cash figure",
+    "Did not read the 10-K auditor opinion or the details of the debenture terms",
+    "Reverse split and NYSE appeal outcomes unknown"
+   ],
+   "served_by": "claude-sonnet-5-5"
+  }
+ },
+ "reviewer_input": {
+  "filings": {
+   "risk_level": "severe",
+   "summary": "Nuburu's going-concern doubt has not been alleviated. The Q1 2026 10-Q (filed 2026-05-20) says substantial doubt remains even after management's plans. Stockholders' equity was a deficit of $15.2M at 12/31/2025, and positive $2.17M at 3/31/2026. The company has relied on repeated dilutive financings: convertible debentures, an equity line and a continuing stream of registration statements. The stock traded below $0.10 on 2026-07-17, and NYSE American began delisting proceedings that day. The company plans to appeal and do a reverse split. A July 2026 offering is meant to redeem about $15.5M of a December 2025 debenture that matures in December 2026. It also halts use of the equity line for at least 90 days. That relieves some near-term pressure, but it was funded at very low share prices. Other warning signs include a late 10-Q (an NT 10-Q was filed), a 2025 non-reliance restatement (8-K item 4.02), and a 10-K/A. Overall, a high risk of failure or restructuring.",
+   "evidence": [
+    {
+     "source": "0001193125-26-232836",
+     "quote": "Management believes that the actions described above could significantly reduce the conditions that raise substantial doubt of the Company\u2019s ability to continue as a going concern. However, substantial doubt about the Company's ability to continue as a going concern remains.",
+     "why_it_matters": "The latest quarterly report still states substantial going-concern doubt.",
+     "quote_verified": true
+    },
+    {
+     "source": "0001193125-26-232836",
+     "quote": "we will not be able to sustain operations and will need to consider alternatives, which could include a sale, liquidation, or dissolution of the business",
+     "why_it_matters": "Management itself names liquidation as a possible outcome if financing fails.",
+     "quote_verified": true
+    },
+    {
+     "source": "0001193125-26-310537",
+     "quote": "the Company received a letter from the NYSE American stating that it had commenced proceedings to delist the Company\u2019s Common Stock from the NYSE American",
+     "why_it_matters": "Delisting proceedings began after the stock traded below $0.10, which signals severe equity impairment and will constrain capital raising.",
+     "quote_verified": true
+    },
+    {
+     "source": "0001193125-26-310537",
+     "quote": "to redeem the approximately $15.5 million remaining principal amount of the outstanding December 2025 debenture, which matures in December 2026",
+     "why_it_matters": "A large near-term debt maturity is being refinanced through a dilutive equity offering.",
+     "quote_verified": true
+    }
+   ],
+   "data_gaps": [
+    "No financial statement data on cash balance or burn was reviewed",
+    "The 10-K auditor opinion text was not read",
+    "The size and net proceeds of the July 2026 offering were not confirmed",
+    "The S-1 filings could not be read"
+   ],
+   "served_by": "claude-sonnet-5-5",
+   "evidence_removed_unverified": 0
+  },
+  "financials": {
+   "risk_level": "high",
+   "summary": "Nuburu shows high distress risk. It has no revenue, large losses, and current liabilities far above current assets. Cash rose recently, but that came from financing rather than operations, and cash burn is about $16M a year. At 2026-03-31, cash was $8.27M, current assets $35.7M and current liabilities $63.4M, so working capital was about -$27.7M. Total assets were $76.1M against liabilities of $73.0M, leaving thin equity of $2.2M. Equity was -$15.2M at 2025-12-31 and -$53.9M at 2025-09-30, so the improvement points to recapitalisation or asset revaluation rather than earnings. Retained earnings are -$200.9M. Trailing operating cash flow was -$16.1M and EBIT -$18.4M. Net income of -$79.1M probably includes large non-cash charges. Cash fell from $24.7M to $8.3M in one quarter, which implies a burn rate far above the annual figure if the quarter is taken at face value, or else cash was spent on assets. At that pace cash covers only a few quarters. The Altman Z'' score is -12.6, which is distressed, though it is less informative for a company like this. The latest data are about 135 days old, and the 2025-12-31 and 2026-03-31 filings repeat the same annual income figures, so the flow figures are not clearly current.",
+   "evidence": [
+    {
+     "source": "financials",
+     "quote": "2026-03-31: cash 8,267,110; current_assets 35,693,910; current_liabilities 63,384589",
+     "why_it_matters": "Current liabilities are far above current assets, and cash covers only a small part of them, so the company depends on refinancing or new capital.",
+     "quote_verified": null
+    },
+    {
+     "source": "financials",
+     "quote": "cash 24,661,284 at 2025-12-31 vs 8,267,110 at 2026-03-31; cfo -16,090,302",
+     "why_it_matters": "Cash fell by about $16M in one quarter, which implies rapid consumption of the cash raised.",
+     "quote_verified": null
+    },
+    {
+     "source": "financials",
+     "quote": "equity 2,172,572 (2026-03-31) vs -15,182,173 (2025-12-31); -53,856,310 (2025-09-30)",
+     "why_it_matters": "Equity is barely positive and only recently recovered, which suggests it depends on financing events.",
+     "quote_verified": null
+    },
+    {
+     "source": "financials",
+     "quote": "revenue 0; net_income -79,071,276; z2 -12.565",
+     "why_it_matters": "There is no revenue, losses are large, and the Z'' score is in the distress zone.",
+     "quote_verified": null
+    }
+   ],
+   "data_gaps": [
+    "No filing text or going-concern language reviewed",
+    "Latest balance sheet is about 135 days old",
+    "Income and cash flow figures look like repeated annual figures, so the current quarterly burn is unclear",
+    "Debt maturities and the terms of any new financing are unknown",
+    "No market data"
+   ],
+   "served_by": "claude-sonnet-5-5",
+   "evidence_removed_unverified": 0
+  },
+  "events": {
+   "risk_level": "severe",
+   "summary": "Nuburu shows a company that has lost control of its situation. Over the past 15 months it has done a continuous string of dilutive financings, received repeated NYSE American listing notices, and is now facing delisting proceedings. The credit backdrop is benign, so the stress comes from the company itself. The Baa spread is 1.67 points, at the 17th percentile of the last ten years.\n\nKey facts:\n- **Going concern:** The Q1 2026 10-Q, filed 2026-05-20 after an NT 10-Q on 2026-05-18, says substantial doubt remains. It cites operating losses, negative operating cash flow, significant debt service and reliance on external financing.\n- **Cash:** Cash fell from $24.7M at year-end 2025 to $8.3M at 2026-03-31, even after about $12M raised in the February 2026 offering. Q1 stockholders' equity was only $2.2M, against a deficit of $15.2M at year-end.\n- **Financing:** There were more than 15 financing 8-Ks since mid-2025, many with item 2.03 debt obligations and 3.02 unregistered equity sales. There were also repeated S-1 and 424B5 filings, a standby equity purchase agreement (SEPA, an equity line), and convertible debentures with monthly amortization.\n- **July 2026 raise:** A July 2026 offering used Series B preferred convertible at the lower of two recent closing bids, with a 90-day issuance lockup. It was partly meant to redeem about $15.5M of debenture and halt use of the equity line.\n- **Listing:** On 2026-07-17 NYSE American started delisting proceedings because the stock traded below $0.10. The company plans to appeal and do a reverse split. There were earlier 3.01 notices in July 2025, October 2025, February 2026 and May 2026.\n- **Accounting:** An 8-K Item 4.02 non-reliance notice in June 2025 and a 10-Q/A in July 2025 point to restatement. There were also NT 10-Q filings in both May 2025 and May 2026.\n- **Other:** There was a March 2026 5.02 officer or director departure, and the company is acquiring businesses (Lyocon, Maddox) while distressed.\n\nThe pattern is survival financing with toxic, dilutive terms, which is not routine housekeeping.",
+   "evidence": [
+    {
+     "source": "0001193125-26-310537",
+     "quote": "the Company received a letter from the NYSE American stating that it had commenced proceedings to delist the Company\u2019s Common Stock from the NYSE American because the Company was not in compliance with Section 1003(f)(v)",
+     "why_it_matters": "Delisting proceedings started because the stock traded below $0.10. That signals extreme dilution and collapsed equity value.",
+     "quote_verified": true
+    },
+    {
+     "source": "0001193125-26-232836",
+     "quote": "substantial doubt about the Company's ability to continue as a going concern remains.",
+     "why_it_matters": "Management itself acknowledges going-concern doubt.",
+     "quote_verified": true
+    },
+    {
+     "source": "0001193125-26-232836",
+     "quote": "we had cash and cash equivalents of $8,267,110 as compared to $24,661,284 as of December 31, 2025",
+     "why_it_matters": "Cash fell by two-thirds in one quarter despite new capital raised.",
+     "quote_verified": true
+    },
+    {
+     "source": "0001193125-26-310537",
+     "quote": "to redeem the approximately $15.5 million remaining principal amount of the outstanding December 2025 debenture",
+     "why_it_matters": "The company is using a dilutive raise to refinance debt, with variable-price convertible preferred and a halt to the equity line.",
+     "quote_verified": true
+    },
+    {
+     "source": "filing_list",
+     "quote": "8-K 2025-06-25 item 4.02 non-reliance; NT 10-Q 2025-05-16 and 2026-05-18",
+     "why_it_matters": "Non-reliance and repeated late filings point to weak financial controls.",
+     "quote_verified": null
+    },
+    {
+     "source": "market",
+     "quote": "Baa spread 1.67 pts, 17th percentile",
+     "why_it_matters": "The credit backdrop is benign, so the distress is company-specific.",
+     "quote_verified": null
+    }
+   ],
+   "data_gaps": [
+    "Q2 2026 10-Q not yet filed, so no June 30 cash figure",
+    "Did not read the 10-K auditor opinion or the details of the debenture terms",
+    "Reverse split and NYSE appeal outcomes unknown"
+   ],
+   "served_by": "claude-sonnet-5-5",
+   "evidence_removed_unverified": 0
+  }
+ },
+ "quotes_checked": 8,
+ "quotes_verified": 8,
+ "tool_calls": [
+  [
+   "list_filings"
+  ],
+  [
+   "search_filing",
+   "0001193125-26-232836",
+   "substantial doubt going concern liquidity default notes"
+  ],
+  [
+   "search_filing",
+   "0001193125-26-310537",
+   "Nasdaq delisting notice stockholders equity agreement"
+  ],
+  [
+   "financials"
+  ],
+  [
+   "list_filings"
+  ],
+  [
+   "credit_market"
+  ],
+  [
+   "search_filing",
+   "0001193125-26-310537",
+   "delisting notice stockholders' equity minimum bid agreement"
+  ],
+  [
+   "search_filing",
+   "0001193125-26-232836",
+   "substantial doubt going concern cash working capital"
+  ]
+ ],
+ "usage": {
+  "input": 4862,
+  "output": 4883,
+  "cache_read": 17736,
+  "cache_write": 25740
+ },
+ "about_this_example": {
+  "source": "stored result from the test behind the paper; tool results rebuilt by replaying the recorded calls",
+  "run": 1,
+  "runs": 5,
+  "warning_level_in_each_run": [
+   4,
+   3,
+   3,
+   3,
+   3
+  ],
+  "months_before_matched_bankruptcy": 3,
+  "matched_bankruptcy_date": "2026-11-13",
+  "reviewer_step": "reused",
+  "role_in_test": "matched survivor",
+  "bankruptcy_reported": null,
+  "checked_on": "2026-12-18"
+ }
+}
